@@ -1,16 +1,21 @@
-# Python Practice
+# Python System Utilities
 
-This repository contains Python programs completed as part of my Bachelor of Computer Applications (BCA) coursework.
+A collection of beginner-friendly Python utilities related to cloud computing, networking, Linux, and cybersecurity concepts.
 
-## Topics Covered
+## Projects Included
 
-- Variables
-- Loops
-- Functions
-- Lists
-- Tuples
-- Dictionaries
-- File Handling
-- Basic Problem Solving
+- System Information Viewer
+- Password Generator
+- Password Strength Checker
+- IP Address Finder
+- Linux Command Helper
+- Basic Port Scanner
 
-I will continue updating this repository as I learn more Python concepts.
+## Technologies Used
+
+- Python 3
+- socket
+- platform
+- os
+- re
+- random
