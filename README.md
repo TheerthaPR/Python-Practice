@@ -1,21 +1,23 @@
 # Python System Utilities
 
-A collection of beginner-friendly Python utilities related to cloud computing, networking, Linux, and cybersecurity concepts.
+A collection of beginner-friendly Python utilities inspired by cloud computing, Linux, networking, and cybersecurity concepts.
 
-## Projects Included
+# Projects
 
+- Cloud Resource Monitor
 - System Information Viewer
+- IP Address Finder
 - Password Generator
 - Password Strength Checker
-- IP Address Finder
 - Linux Command Helper
 - Basic Port Scanner
 
 ## Technologies Used
 
 - Python 3
+- psutil
 - socket
 - platform
 - os
-- re
 - random
+- re
